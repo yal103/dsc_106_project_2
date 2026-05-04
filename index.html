@@ -44,6 +44,7 @@
       font-size: clamp(2rem, 5vw, 3.25rem);
       line-height: 1.1;
       margin: 0 0 0.75rem;
+      text-wrap: balance;
     }
 
     h2 {
@@ -128,81 +129,170 @@
 
     <section>
       <h2>Proposition</h2>
+
       <div class="proposition">
         <strong>States with lower abortion access place a greater travel burden on residents seeking abortion care.</strong>
       </div>
+
       <p>
         I explored a dataset about abortion access across U.S. states, focusing on national access ranking,
-        out-of-state travel rates, abortion rates per 1,000 women, and clinic availability.
+        out-of-state travel rates, abortion rates per 1,000 women, and clinic availability. I used these variables
+        to examine whether lower-access states appear to create greater travel burdens, and whether abortion rates
+        themselves follow the same pattern. The two visualizations below use the same general topic but frame the
+        data in different ways: one makes the proposition look more convincing, while the other complicates it.
       </p>
     </section>
 
     <section class="support">
-      <h2>Visualization 1: Supporting the Proposition</h2>
+      <h2>Visualization 1: Argument Supporting the Proposition</h2>
+
       <figure>
-        <img class="plot" src="prop-1-1.png">
+        <img class="plot" src="prop-1-1.png" alt="First visualization showing out-of-state travel rates split by higher-access and lower-access states">
+        <figcaption>
+          Figure 1. States are split into higher-access and lower-access groups, showing that lower-access states tend to have higher out-of-state travel burdens.
+        </figcaption>
       </figure>
+
+      <p>
+        The first visualization supports my proposition by splitting states into the top 50% and bottom 50%
+        based on national access rank. The bottom 50% lower-access states are shown in red, while the top 50%
+        higher-access states are shown in green. Overall, the red group contains more states with high out-of-state
+        travel rates, suggesting that residents in lower-access states are more likely to leave their state for care.
+      </p>
+
+      <h3>Design Decisions and Rationale</h3>
+
+      <ul>
+        <li>
+          <strong>Splitting states into top 50% vs. bottom 50% by access rank</strong>
+          <span class="score">+1.5</span><br>
+          This is mostly earnest because it makes the comparison between higher-access and lower-access states easy
+          to understand. However, reducing access into two groups simplifies the data and hides differences within
+          each half.
+        </li>
+
+        <li>
+          <strong>Using green for higher access and red for lower access</strong>
+          <span class="score">+1</span><br>
+          The color choice is persuasive because it creates an immediate visual contrast between the two groups.
+          It is somewhat emotionally loaded because red can imply danger or urgency, but it still matches the
+          meaning of lower access.
+        </li>
+
+        <li>
+          <strong>Sorting states from highest access to lowest access</strong>
+          <span class="score">+2</span><br>
+          This is an earnest design choice because it directly reflects the access ranking variable. It helps the
+          reader see how out-of-state travel rates differ across the access ranking.
+        </li>
+
+        <li>
+          <strong>Adding a vertical divider between the two groups</strong>
+          <span class="score">+1.5</span><br>
+          The divider makes the inequality split visually clear. It helps the reader quickly compare the top and
+          bottom halves without needing to interpret every individual state.
+        </li>
+
+        <li>
+          <strong>Using a title that emphasizes inequality</strong>
+          <span class="score">+1</span><br>
+          The title frames the visualization around inequality before the reader even studies the chart. This is
+          persuasive, but not completely deceptive because the chart is intentionally showing a split between
+          higher-access and lower-access states.
+        </li>
+      </ul>
     </section>
 
     <section class="challenge">
-      <h2>Visualization 2: Opposing the Proposition</h2>
-      <figure>
-        <img class="plot" src="prop-2.1.png">
-      </figure>
-    </section>
+      <h2>Visualization 2: Argument Complicating the Proposition</h2>
 
-    <!-- ========================= -->
-    <!-- UPDATED FINAL REFLECTION -->
-    <!-- ========================= -->
+      <figure>
+        <img class="plot" src="prop-2.1.png" alt="Second visualization showing abortion rates sorted by state and colored by access group">
+        <figcaption>
+          Figure 2. States are sorted by abortion rate rather than access rank, showing that abortion rates do not perfectly follow the access ranking groups.
+        </figcaption>
+      </figure>
+
+      <p>
+        This visualization challenges a simple interpretation of the proposition by sorting states by abortion rate
+        instead of access rank. While lower-access states often face travel burdens, abortion rates do not perfectly
+        follow the access ranking. Some lower-access states still appear in the middle or higher part of the
+        distribution, while some higher-access states appear lower. This suggests that access rank alone does not
+        fully explain abortion rates, and that abortion access is shaped by other factors such as geography,
+        neighboring-state access, legal context, population distribution, and the ability to travel.
+      </p>
+
+      <h3>Design Decisions and Rationale</h3>
+
+      <ul>
+        <li>
+          <strong>Sorting states by abortion rate instead of access rank</strong>
+          <span class="score">+1.5</span><br>
+          This helps challenge the first visualization by shifting the focus from travel burden to actual abortion
+          rate. It is earnest because the ordering is transparent, but it also changes the visual story by making
+          the relationship between access and outcomes look less clean.
+        </li>
+
+        <li>
+          <strong>Keeping the same green/red access colors</strong>
+          <span class="score">+2</span><br>
+          Using the same color scheme across both plots makes the comparison easier and more consistent. It lets
+          the reader see that states from both access groups appear throughout the abortion-rate distribution.
+        </li>
+
+        <li>
+          <strong>Using a title that emphasizes complexity</strong>
+          <span class="score">+1</span><br>
+          The title frames the chart as a counterargument instead of a neutral display. This is persuasive, but it
+          is not fully deceptive because the plot does show that abortion rates are mixed across both access groups.
+        </li>
+
+        <li>
+          <strong>Using a bar chart for state-by-state comparison</strong>
+          <span class="score">+0.5</span><br>
+          A bar chart makes it easy to compare individual states, but it also encourages the reader to focus on
+          specific examples rather than the overall statistical relationship. I chose it because the assignment
+          focuses on persuasion, and the sorted bars make the counterargument more visually clear.
+        </li>
+
+        <li>
+          <strong>Keeping all states visible rather than filtering to only selected examples</strong>
+          <span class="score">+2</span><br>
+          This is an earnest choice because it avoids cherry-picking only the states that support the counterargument.
+          It makes the plot more crowded, but it also gives the reader a fuller view of the distribution.
+        </li>
+      </ul>
+    </section>
 
     <section>
       <h2>Final Reflection</h2>
 
       <p>
-        Designing these two visualizations showed me how much the same dataset can support
-        different arguments depending on how the data is grouped, sorted, colored, and titled. For
-        the first visualization, it was fairly straightforward to make the inequality argument because
-        splitting states into higher-access and lower-access groups made the difference in travel
-        burden easier to see. However, it was harder to make sure I was not overstating the
-        relationship, because not every lower-access state had a high travel rate and not every
-        higher-access state had a low one. By grouping states into top 50% and bottom 50%, I
-        simplified the data, which can hide variation within each group and make the difference
-        appear stronger than it actually is.
+        Designing these two visualizations showed me how much the same dataset can support different arguments
+        depending on how the data is grouped, sorted, colored, and titled. For the first visualization, it was fairly
+        straightforward to make the inequality argument because splitting states into higher-access and lower-access
+        groups made the difference in travel burden easier to see. However, it was harder to make sure I was not
+        overstating the relationship, because not every lower-access state had a high travel rate and not every
+        higher-access state had a low one.
       </p>
 
       <p>
-        The second visualization surprised me because it showed that abortion access is more
-        complicated than simply ranking states from high access to low access. When I sorted by
-        abortion rate instead, the red and green states became more mixed. This made me realize
-        that one visualization can make a relationship look strong, while another can make the
-        same relationship look less certain. However, this design choice can also shift the reader’s
-        attention away from access and toward abortion rates, which may lead them to
-        underestimate how much access still affects travel burden.
+        The second visualization surprised me because it showed that abortion access is more complicated than simply
+        ranking states from high access to low access. When I sorted by abortion rate instead, the red and green states
+        became more mixed. This made me realize that one visualization can make a relationship look strong, while
+        another can make the same relationship look less certain. The challenge was deciding what was persuasive but
+        still fair.
       </p>
 
       <p>
-        Another important point is how specific design choices in my charts can influence
-        interpretation. For example, using red and green colors creates a strong visual contrast that
-        can make the difference between groups feel more dramatic. In addition, the titles and
-        annotations can guide the reader toward a certain conclusion before they fully examine the
-        data. These choices are persuasive, but they can also be misleading if they push a stronger
-        message than what the data clearly supports.
+        After this assignment, I would define ethical analysis and visualization as making design choices that guide
+        the reader toward an argument without hiding uncertainty or complexity in the data. I think acceptable
+        persuasion includes choices like sorting, color coding, grouping, and clear titles, as long as the transformation
+        is understandable. Misleading visualization happens when the designer hides important context, uses labels that
+        overstate the data, filters the data in a way that changes the story without explanation, or makes the reader
+        believe the chart proves something stronger than it actually does.
       </p>
-
-      <p>
-        After this assignment, I would define ethical analysis and visualization as making design
-        choices that guide the reader toward an argument without hiding uncertainty or complexity
-        in the data. I think acceptable persuasion includes choices like sorting, color coding,
-        grouping, and clear titles, as long as the transformation is understandable. However,
-        visualization becomes misleading when these choices simplify the data too much, hide
-        important variation, or encourage the reader to draw conclusions that are stronger than the
-        evidence. In real-world contexts, these kinds of design decisions could influence how people
-        understand issues like abortion access and travel burden, even though the underlying data
-        remains the same.
-      </p>
-
     </section>
-
   </main>
 </body>
 </html>
